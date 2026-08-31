@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Milon Furniture</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        header {
+            color: red;
+            background:#5#5#5;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: green;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color:white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background:white;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+            color: green;
+        }
+
+        .hero button {
+            background: #5a3218;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .products {
+            padding: 30px 15px;
+            text-align: center;
+        }
+
+        .product-box {
+            background: white;
+            margin: 15px auto;
+            padding: 20px;
+            max-width: 350px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .product-box h3 {
+            color: #5a3218;
+        }
+
+        .contact {
+            background: #5a3218;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🪑 Milon Furniture</h1>
+    <p>आपके घर के लिए शानदार Furniture</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Beautiful Wooden Furniture</h2>
+    <p>मजबूत और शानदार लकड़ी का Furniture</p>
+
+    <button onclick="showMessage()">click</button>
+</section>
+
+<section class="products" id="products">
+
+    <h2>हमारे Products</h2>
+
+    <div class="product-box">
+        <h3>🛏️ Wooden Bed</h3>
+        <p>मजबूत और सुंदर लकड़ी का बेड</p>
+        <button onclick="showMessage()">जानकारी लें</button>
+    </div>
+
+    <div class="product-box">
+        <h3>🛋️ Sofa</h3>
+        <p>घर के लिए आरामदायक Sofa</p>
+        <button onclick="showMessage()">जानकारी लें</button>
+    </div>
+
+    <div class="product-box">
+        <h3>🪑 Chair</h3>
+        <p>मजबूत Wooden Chair</p>
+        <button onclick="showMessage()">जानकारी लें</button>
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 9661809480</p>
+    <p>📍 Milon Furniture</p>
+</section>
+
+<footer>
+    © 2026 Milon Furniture
+</footer>
+
+<script>
+function showMessage() {
+    alert("Milon Furniture से संपर्क करने के लिए 9661809480 पर कॉल करें।");
+}
+</script>
+
+</body>
+</html>
